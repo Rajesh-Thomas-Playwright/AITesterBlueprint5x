@@ -1,0 +1,8 @@
+{
+  "jiraUrl": "https://rmtaitraining.atlassian.net/",
+  "jiraEmail": "rmtinfinitesolutions@gmail.com",
+  "provider": "groq",
+  "ollamaUrl": "http://localhost:11434",
+  "ollamaModel": "",
+  "groqModel": "openai/gpt-oss-120b"
+}
